@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171512">
+  <meta name="description" content="Maru Guest Lodge in Lotus Gardens, Atteridgeville, Pretoria. Comfortable accommodation, convenient booking and friendly service.">
+  <title>Maru Guest Lodge | Comfort & Relaxation</title>
+  <style>
+    :root{--ink:#171512;--gold:#c5a16a;--cream:#f7f4ee;--muted:#77736c;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none} img{display:block;width:100%;object-fit:cover}
+    .topbar{background:#111;color:#eee;text-align:center;padding:8px 16px;font-size:12px;letter-spacing:.08em}
+    header{position:sticky;top:0;z-index:10;background:rgba(23,21,18,.97);color:#fff;border-bottom:1px solid #ffffff1c}
+    .nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-family:Georgia,serif;letter-spacing:.12em;font-size:17px}
+    .brand img{width:48px;height:48px;object-fit:contain;border-radius:50%;background:#fff}
+    .brand-mark{width:48px;height:48px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:22px}
+    nav{display:flex;gap:22px;align-items:center;font-size:13px} nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{background:var(--gold);color:#171512;padding:12px 19px;border:0;font-weight:bold;letter-spacing:.04em;display:inline-block;cursor:pointer}
+    .hero{min-height:590px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(10,10,9,.82),rgba(10,10,9,.22)),url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero-inner{max-width:1180px;width:100%;margin:auto;padding:85px 24px}
+    .eyebrow{color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-size:11px;font-weight:bold}
+    h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:normal;line-height:1.15}
+    h1{font-size:clamp(42px,7vw,76px);max-width:700px;margin:17px 0}
+    .hero p{max-width:510px;color:#eee;font-size:17px;margin-bottom:28px}
+    .section{padding:82px 22px}.container{max-width:1120px;margin:auto}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}
+    h2{font-size:clamp(32px,4vw,45px);margin:10px 0 14px}.section-head p,.muted{color:var(--muted)}
+    .intro{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .intro img{height:430px}.intro-copy p{color:var(--muted)}
+    .feature-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.feature{border:1px solid #e6e0d6;padding:9px 13px;font-size:12px}
+    .rooms{background:var(--cream)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .room-card{background:#fff}.room-card img{height:220px}.room-card .pad{padding:20px}.room-card h3{font-size:24px;margin:0 0 8px}.room-card p{font-size:14px;color:var(--muted);margin:0}
+    .rates{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.rate{border:1px solid #e8e1d7;padding:27px;text-align:center}.rate.featured{background:var(--ink);color:white;border-color:var(--ink)}.rate .price{font:36px Georgia,serif;color:var(--gold);margin:12px 0}.rate small{color:var(--muted)}.rate.featured small{color:#ccc}
+    .booking{background:#1b1916;color:#fff}.booking .section-head p{color:#c5c0b7}
+    form{background:#fff;color:var(--ink);padding:30px;max-width:900px;margin:auto}
+    .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}
+    label{font-size:12px;font-weight:bold;letter-spacing:.04em}input,select,textarea{width:100%;padding:13px;border:1px solid #ddd8cf;background:#fff;font:14px Arial;color:#222;border-radius:0}
+    textarea{min-height:95px;resize:vertical}.form-note{font-size:12px;color:#777;margin:14px 0}.submit{width:100%;margin-top:8px;font-size:14px}
+    .gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:190px 190px;gap:12px}.gallery img{height:100%}.gallery img:first-child{grid-row:span 2}
+    .video-box{background:#1a1815;color:#fff;padding:28px;text-align:center;margin-top:24px}.video-box video{width:100%;max-height:480px;background:#090909;margin-top:15px}
+    .amenities{background:var(--cream)}.amenity-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}.amenity{padding:24px 12px;background:white}.amenity b{display:block;margin:8px 0}.amenity span{font-size:25px;color:var(--gold)}
+    .nearby{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.nearby article{border-top:2px solid var(--gold);padding:18px 0}.nearby h3{font-size:22px;margin:5px 0}.nearby p{color:var(--muted);font-size:14px}
+    .contact{background:var(--cream)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.contact-item{margin:18px 0}.contact-item strong{display:block;font-size:12px;letter-spacing:.1em;color:#8b704b}
+    footer{background:#111;color:#ccc;padding:30px 22px;text-align:center;font-size:12px}footer strong{color:var(--gold)}
+    .float-wa{position:fixed;right:20px;bottom:20px;background:#1fa855;color:white;padding:14px 18px;border-radius:40px;z-index:20;box-shadow:0 5px 20px #0003;font-weight:bold;font-size:13px}
+    @media(max-width:800px){nav{display:none}.intro,.contact-grid{grid-template-columns:1fr}.intro img{height:300px}.cards,.rates,.nearby{grid-template-columns:1fr 1fr}.amenity-grid{grid-template-columns:1fr 1fr}.hero{min-height:520px}.section{padding:62px 18px}}
+    @media(max-width:540px){.cards,.rates,.nearby{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:150px 150px 150px}.gallery img:first-child{grid-row:auto;grid-column:span 2}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.brand{font-size:13px}.hero-inner{padding:70px 20px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">OPEN 24 HOURS &nbsp; | &nbsp; LOTUS GARDENS, PRETORIA &nbsp; | &nbsp; CALL 076 303 1942</div>
+  <header><div class="nav">
+    <a class="brand" href="#home">
+      <img src="images/logo.png" alt="Maru Guest Lodge logo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <span class="brand-mark" style="display:none">M</span>
+      <span>MARU GUEST LODGE</span>
+    </a>
+    <nav><a href="#about">ABOUT</a><a href="#rooms">ROOMS</a><a href="#rates">RATES</a><a href="#gallery">GALLERY</a><a href="#contact">CONTACT</a></nav>
+    <a class="nav-cta" href="#booking">BOOK NOW</a>
+  </div></header>
+
+  <main>
+    <section class="hero" id="home"><div class="hero-inner">
+      <div class="eyebrow">Your comfort is our priority</div>
+      <h1>A welcoming stay.<br><span style="color:var(--gold)">A peaceful escape.</span></h1>
+      <p>Relax, recharge and enjoy comfortable accommodation at Maru Guest Lodge in Lotus Gardens, Pretoria.</p>
+      <a class="btn" href="#booking">MAKE A BOOKING REQUEST</a>
+    </div></section>
+
+    <section class="section" id="about"><div class="container intro">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85" alt="Comfortable guest lodge accommodation">
+      <div class="intro-copy"><div class="eyebrow">Welcome to Maru</div><h2>Rest easy. Feel at home.</h2>
+        <p>Maru Guest Lodge offers a convenient place to unwind in Lotus Gardens, Atteridgeville. Whether you are visiting for a short break or an overnight stay, we look forward to welcoming you.</p>
+        <div class="feature-row"><span class="feature">24-hour service</span><span class="feature">Comfortable rooms</span><span class="feature">Convenient location</span></div>
+      </div>
+    </div></section>
+
+    <section class="section rooms" id="rooms"><div class="container"><div class="section-head"><div class="eyebrow">Stay with us</div><h2>Comfort made simple</h2><p>Explore a selection of accommodation highlights. Contact the lodge to confirm room types and availability.</p></div>
+      <div class="cards">
+        <article class="room-card"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80" alt="Guest room with comfortable bed"><div class="pad"><h3>Relaxing Rooms</h3><p>A welcoming space to rest and recharge.</p></div></article>
+        <article class="room-card"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=80" alt="Modern guest bedroom"><div class="pad"><h3>Peaceful Comfort</h3><p>Enjoy a calm setting during your stay.</p></div></article>
+        <article class="room-card"><img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80" alt="Clean modern bathroom"><div class="pad"><h3>Fresh & Clean</h3><p>Thoughtful essentials for a comfortable visit.</p></div></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="rates"><div class="container"><div class="section-head"><div class="eyebrow">Straightforward pricing</div><h2>Our indicative rates</h2><p>Rates listed below are starting prices. Please confirm current pricing and availability directly with the property.</p></div>
+      <div class="rates">
+        <div class="rate"><div class="eyebrow">Short stay</div><h3>1–2 Hours</h3><div class="price">R200</div><small>Starting rate</small></div>
+        <div class="rate"><div class="eyebrow">Extended short stay</div><h3>3–4 Hours</h3><div class="price">R300</div><small>Starting rate</small></div>
+        <div class="rate featured"><div class="eyebrow">Overnight / Day</div><h3>Full Stay</h3><div class="price">R450</div><small>Starting rate</small></div>
+      </div>
+    </div></section>
+
+    <section class="section booking" id="booking"><div class="container"><div class="section-head"><div class="eyebrow">Plan your visit</div><h2>Request a booking</h2><p>Complete the form and send your request directly to Maru Guest Lodge on WhatsApp. Your booking is not confirmed until the lodge replies.</p></div>
+      <form id="bookingForm">
+        <div class="form-grid">
+          <div class="field"><label for="name">FULL NAME *</label><input id="name" name="name" required placeholder="Your full name"></div>
+          <div class="field"><label for="phone">CONTACT NUMBER *</label><input id="phone" name="phone" required type="tel" placeholder="e.g. 07X XXX XXXX"></div>
+          <div class="field"><label for="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" placeholder="you@example.com"></div>
+          <div class="field"><label for="guests">NUMBER OF GUESTS *</label><select id="guests" name="guests" required><option value="">Select guests</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+          <div class="field"><label for="roomsCount">NUMBER OF ROOMS *</label><select id="roomsCount" name="rooms" required><option value="">Select rooms</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+          <div class="field"><label for="stayType">TYPE OF STAY *</label><select id="stayType" name="stay" required><option value="">Choose stay type</option><option>1–2 hours</option><option>3–4 hours</option><option>Overnight / full night</option><option>Day stay</option></select></div>
+          <div class="field"><label for="checkin">CHECK-IN DATE *</label><input id="checkin" name="checkin" type="date" required></div>
+          <div class="field"><label for="checkout">CHECK-OUT DATE *</label><input id="checkout" name="checkout" type="date" required></div>
+          <div class="field"><label for="checkinTime">PREFERRED CHECK-IN TIME</label><input id="checkinTime" name="checkinTime" type="time" value="14:00"></div>
+          <div class="field"><label for="checkoutTime">PREFERRED CHECK-OUT TIME</label><input id="checkoutTime" name="checkoutTime" type="time" value="10:00"></div>
+          <div class="field full"><label for="message">ADDITIONAL DETAILS / SPECIAL REQUESTS</label><textarea id="message" name="message" placeholder="Tell us about any special requests..."></textarea></div>
+        </div>
+        <p class="form-note">Standard check-in: 14:00 · Standard check-out: 10:00. All requests are subject to availability and confirmation by the lodge.</p>
+        <button class="btn submit" type="submit">SEND BOOKING REQUEST VIA WHATSAPP</button>
+      </form>
+    </div></section>
+
+    <section class="section" id="gallery"><div class="container"><div class="section-head"><div class="eyebrow">A glimpse of your stay</div><h2>Gallery</h2><p>Replace these sample images with real photos of Maru Guest Lodge before publishing.</p></div>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1100&q=85" alt="Guest lodge exterior sample">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=85" alt="Guest room sample">
+        <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=85" alt="Bedroom sample">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Interior sample">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85" alt="Lounge sample">
+      </div>
+      <div class="video-box"><h3>Take a video tour</h3><p class="muted" style="color:#ccc">Add a real lodge video as <b>videos/guesthouse-tour.mp4</b> to display it here.</p>
+        <video controls playsinline poster="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80">
+          <source src="videos/guesthouse-tour.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+      </div>
+    </div></section>
+
+    <section class="section amenities"><div class="container"><div class="section-head"><div class="eyebrow">Thoughtful essentials</div><h2>Facilities & amenities</h2></div>
+      <div class="amenity-grid">
+        <div class="amenity"><span>⌁</span><b>Wi-Fi</b><small>Internet access</small></div>
+        <div class="amenity"><span>♧</span><b>Smoke-free rooms</b><small>Fresh indoor spaces</small></div>
+        <div class="amenity"><span>▤</span><b>Parking</b><small>On-site parking available</small></div>
+        <div class="amenity"><span>☕</span><b>Meals on request</b><small>Breakfast or supper</small></div>
+      </div>
+    </div></section>
+
+    <section class="section"><div class="container"><div class="section-head"><div class="eyebrow">Explore Pretoria</div><h2>Things to do nearby</h2><p>Make time to discover some of Pretoria's well-known attractions.</p></div>
+      <div class="nearby">
+        <article><div class="eyebrow">Heritage</div><h3>Voortrekker Monument</h3><p>An imposing monument commemorating the Afrikaans settlers who arrived in the country during the 1830s.</p><a class="eyebrow" href="https://www.google.com/maps/search/?api=1&query=Voortrekker+Monument+Pretoria" target="_blank" rel="noopener">VIEW LOCATION ↗</a></article>
+        <article><div class="eyebrow">Nature & wildlife</div><h3>National Zoological Gardens</h3><p>A large zoo and research hub featuring a reptile park, aquarium and extensive animal collection.</p><a class="eyebrow" href="https://www.google.com/maps/search/?api=1&query=National+Zoological+Gardens+Pretoria" target="_blank" rel="noopener">VIEW LOCATION ↗</a></article>
+        <article><div class="eyebrow">History & gardens</div><h3>Union Buildings</h3><p>Historic government buildings designed by Sir Herbert Baker and completed in 1913, set among beautiful gardens.</p><a class="eyebrow" href="https://www.google.com/maps/search/?api=1&query=Union+Buildings+Pretoria" target="_blank" rel="noopener">VIEW LOCATION ↗</a></article>
+      </div>
+    </div></section>
+
+    <section class="section contact" id="contact"><div class="container contact-grid">
+      <div><div class="eyebrow">Get in touch</div><h2>We'd love to welcome you.</h2><p class="muted">Contact the lodge to confirm availability, rates or any special arrangements.</p>
+        <div class="contact-item"><strong>PHONE / WHATSAPP</strong><a href="tel:+27763031942">076 303 1942</a></div>
+        <div class="contact-item"><strong>ADDRESS</strong>West, 53 Ditshomo Street, Lotus Gardens,<br>Atteridgeville, Pretoria, 0183, South Africa</div>
+        <div class="contact-item"><strong>OPERATING HOURS</strong>Open 24 hours</div>
+        <div class="contact-item"><strong>CHECK-IN / CHECK-OUT</strong>Check-in: 14:00 · Check-out: 10:00</div>
+        <a class="btn" href="https://wa.me/27763031942?text=Hello%20Maru%20Guest%20Lodge%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">CHAT ON WHATSAPP</a>
+      </div>
+      <div><iframe title="Map to Maru Guest Lodge" src="https://www.google.com/maps?q=53%20Ditshomo%20Street%2C%20Lotus%20Gardens%2C%20Pretoria&output=embed" width="100%" height="390" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div></section>
+  </main>
+  <footer><strong>MARU GUEST LODGE</strong><br>Comfort • Privacy • Relaxation<br><br>© <span id="year"></span> Maru Guest Lodge. All rights reserved.</footer>
+  <a class="float-wa" href="https://wa.me/27763031942?text=Hello%20Maru%20Guest%20Lodge" target="_blank" rel="noopener">● WhatsApp us</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const today = new Date().toISOString().split('T')[0];
+  const ci = document.getElementById('checkin'), co = document.getElementById('checkout');
+  ci.min = today; co.min = today;
+  ci.addEventListener('change', () => { co.min = ci.value || today; if (co.value && co.value < ci.value) co.value = ci.value; });
+  document.getElementById('bookingForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    if (!this.reportValidity()) return;
+    if (co.value < ci.value) { alert('Check-out date cannot be before check-in date.'); return; }
+    const d = new FormData(this);
+    const message = [
+      'Hello Maru Guest Lodge, I would like to request a booking.',
+      '', 'Customer name: ' + d.get('name'), 'Contact number: ' + d.get('phone'),
+      'Email: ' + (d.get('email') || 'Not provided'), 'Guests: ' + d.get('guests'),
+      'Rooms: ' + d.get('rooms'), 'Stay type: ' + d.get('stay'),
+      'Check-in: ' + d.get('checkin') + ' at ' + (d.get('checkinTime') || '14:00'),
+      'Check-out: ' + d.get('checkout') + ' at ' + (d.get('checkoutTime') || '10:00'),
+      'Additional details: ' + (d.get('message') || 'None'),
+      '', 'Please confirm availability and the total price. Thank you.'
+    ].join('\n');
+    window.open('https://wa.me/27763031942?text=' + encodeURIComponent(message), '_blank');
+  });
+</script>
+</body></html>
